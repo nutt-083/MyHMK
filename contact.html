@@ -1,0 +1,80 @@
+<html>
+    <head>
+        <style>
+            .from-input{
+                margin-bottom: 16px;
+            }
+            input{
+                width: 80%;
+                font-size: 16px;
+            }
+            select{
+                width: 80px;
+                font-size: 16px;
+                padding-top:auto;
+                padding-bottom: auto;
+            }
+            .in-line{
+                display:inline-block;
+                width: 80px;
+            }
+            form{
+                border: 3px solid black;
+                background-color: aqua;
+                padding: 24px;
+                padding-left: 24px;
+                width: 400px;
+                border-radius: 8px;
+            }
+            textarea{
+                width: 80%;
+                font-size: 20px;
+                padding: 4px;
+                height: 30%;
+            }
+        </style>
+        <title>Contact</title>
+    </head>
+    <body>
+    <p>
+        <a href="./index.html">Home</a> |
+        <a href="./education.html">Education</a> |
+        <a href="./work.html">Work Experience</a> |
+        <a href="./contact.html">Contact Me</a> |
+    </p>
+    <h1>Contact Me</h1><br>
+    <form  action="./thankyou.html">
+        <div class="from-input">
+            <label for="Your name">Enter your info</label>
+        </div>
+        <div class="from-input">
+            <label for="your name">Your name</label><br>
+            <input type="text" id="your name"/>
+        </div>
+        <div class="from-input">
+            <label for="your email">Your E-mail</label><br>
+            <input type="text" id="your email"/>
+        </div>
+        <div>
+            <label for="gender">Gender</label>
+        </div>
+        <div class="from-input">
+            <select>
+            <option disabled selected>Select..</option>
+            <option>Male</option>
+            <option>FeMale</option>
+            </select><br><br>
+            <div class="from-input">
+                <label for="msg">Message:</label><br>
+                <textarea id="msg"row="5" cols="40"></textarea>
+            </div>
+            <div class="in-line">
+                <input class="submit-btn" type="submit" value="Send">
+            </div>
+            <div class="in-line">
+                <input class="submit-btn" type="reset" value="Clear">
+            </div>
+        </div>
+    </form>
+    </body>
+</html>
